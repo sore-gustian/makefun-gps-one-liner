@@ -13,7 +13,7 @@ import os
 
 LINE = (
     "Continue straight for the next three miles. I have no idea where we are, "
-    "but I say that with total confidence."
+    "but I say that with the full confidence of twenty-four satellites."
 )
 
 
